@@ -1,0 +1,7 @@
+{
+  "name": "mein-semester",
+  "private": true,
+  "scripts": {
+    "test": "node tests/import.test.js"
+  }
+}
